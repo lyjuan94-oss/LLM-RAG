@@ -189,4 +189,17 @@ Open the desired notebook and execute its cells sequentially.
 - Some workflows depend on external websites and may require adjustments when their HTML structures change.
 - LinkedIn automation depends on browser configuration, authentication, and the availability of the corresponding page elements.
 - LLM-based workflows require a compatible local Ollama model.
-- Embedding models may need to be downloaded or
+- Embedding models may need to be downloaded or configured before execution.
+- Input PDF documents must be available in the expected paths.
+- Credentials and sensitive configuration values should be provided through environment variables rather than hardcoded in notebooks.
+- Model outputs should be validated against the original source documents, particularly when used for professional assessments.
+
+## Project Scope
+
+The repository explores the integration of traditional information retrieval techniques with modern LLM-based approaches.
+
+Its main objective is to experiment with different technologies and workflows for collecting, processing, indexing, and analyzing unstructured information, particularly in the context of professional profiles, CV evaluation, and job opportunity research.
+
+## License
+
+No license has been specified yet.
